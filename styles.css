@@ -628,4 +628,35 @@ body{
 		grid-template-columns: repeat(1, 1fr);
     }
 }
-	
+
+
+.footer__container {
+   
+}
+
+
+.build-by {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    z-index: 9999;
+    animation: popupFade 2s infinite;
+}
+
+@keyframes popupFade {
+    0% {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    100% {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+}
